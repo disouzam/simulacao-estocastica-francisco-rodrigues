@@ -1,0 +1,11 @@
+[project]
+name = "simulacao-estocastica"
+version = "0.1.0"
+description = "Configuração do uv para gerar o requirements.txt via CLI e centralizar o controle das versões das bibliotecas"
+readme = "README.md"
+requires-python = ">=3.15.3"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+]
